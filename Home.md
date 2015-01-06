@@ -12,15 +12,15 @@ Though its vision has its roots in psychology, it’s important to recognize tha
 # App
 This app, tentatively named Health15, will be targeted for iPhone and iPod since iPad has no Health.app as of iOS 8.
 ### Input 
-<img align="right" src="http://i.imgur.com/aRHTnxl.png">
+<img align="right" src="https://raw.githubusercontent.com/BasO/Health15/master/Images/new.png?token=AI_y448ld9S2FVDoqu8orEUVFdMLDL2yks5UtVeVwA%3D%3D">
 The app will pull its variables from two sources: it will use Health.app for any biological data that the user records using other apps, and it will use data that the user can input from within the app: on the first ‘tab’ (image), the user can input how they feel using a 5-point scale scoring system that might be (not sure) represented as 5 emotions instead of the numbers 1 to 5. The user can also record their productivity using a build-in [pomodoro system](http://pomodorotechnique.com) function, which will be accessible by scrolling horizontally. Both the ‘happiness’ and ‘pomodoro’-data will, just like the Health.app data, be saved in time, but will unlike Health.app data be limited for use in the app itself. Possibly, there will be a setting to set up an periodical reminder for the “Rate your mood” page in settings. 
 
 ### Log 
-<img align="right" src="http://i.imgur.com/npl7QgP.png">
+<img align="right" src="https://raw.githubusercontent.com/BasO/Health15/master/Images/log.png?token=AI_y4xBYkA_UsjoXCAdHnoRaVHtR3D8Gks5UtVeDwA%3D%3D">
 All logged data will be viewable in the second ‘tab’ (image), which presents a log for each individual variable that the user wants to log. The user can choose which variables they want to log, and they can see a variable-optimized historical graph, which the user may set to ‘week’, ‘month’ and ‘year’. There will be a bit of empty space between the ‘happiness’ and ‘pomodoros’ variables and the other variables to signify the difference in source used.
 
 ### Analysis 
-<img align="right" src="http://i.imgur.com/MZgA7Ph.png">
+<img align="right" src="https://raw.githubusercontent.com/BasO/Health15/master/Images/analysis.png?token=AI_y40jaeIH8sHyMXIe7kPhG-KvMkYEmks5UtVdmwA%3D%3D">
 The third ‘tab’ (image) is the meat of the game: after some days (that is, after the period of time necessary for a scientifically-responsible longitudinal analysis), it will show the influence that each variable has on the other variables. The app will use a network analysis to calculate these numbers. Links with a weak strength will not be displayed. The user can scroll horizontally to see the strongest influences high-to-low. 
 
 # Behind the screens
