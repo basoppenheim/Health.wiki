@@ -1,6 +1,6 @@
 * [Introduction](#introduction)
  * [Vision](#vision)
-* [App](#app)
+* [Design](#design)
  * [Input](#input)
  * [Log](#log)
  * [Analysis](#analysis)
