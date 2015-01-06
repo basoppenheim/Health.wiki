@@ -4,4 +4,7 @@
  * [Input](#input)
  * [Log](#log)
  * [Analysis](#analysis)
-* [Behind the screens](#behindthescreens)
+* [Behind the screens](#behind-the-screens)
+ * [Possible hardships](#possible-hardships)
+ * [Possible extra ideas](#possible-extra-ideas-in-case-of-time-left)
+ * [Similar applications](#similar-applications)
