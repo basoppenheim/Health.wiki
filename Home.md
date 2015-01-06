@@ -13,15 +13,15 @@ Though its vision has its roots in psychology, it’s important to recognize tha
 
 ### Input 
 <img align="right" src="http://i.imgur.com/aRHTnxl.png">
-The app will pull its variables from two sources: it will use Health.app for any biological data that the user records using other apps, and it will use data that the user can input from within the app: on the first ‘tab’ (see Figure 1), the user can input how they feel using a 5-numbered scoring system. The user can also record their productivity using a build-in _pomodoro system_ function, which will be accessible by scrolling horizontally. Both the ‘happiness’ and ‘pomodoro’-data will, just like the Health.app data, be saved in time, but will unlike Health.app data be limited for use in the app itself. Possibly, there will be a setting to set up an periodical reminder for the “Rate your mood” page in settings. 
+The app will pull its variables from two sources: it will use Health.app for any biological data that the user records using other apps, and it will use data that the user can input from within the app: on the first ‘tab’ (image), the user can input how they feel using a 5-numbered scoring system. The user can also record their productivity using a build-in _pomodoro system_ function, which will be accessible by scrolling horizontally. Both the ‘happiness’ and ‘pomodoro’-data will, just like the Health.app data, be saved in time, but will unlike Health.app data be limited for use in the app itself. Possibly, there will be a setting to set up an periodical reminder for the “Rate your mood” page in settings. 
 
 ### Log 
 <img align="right" src="http://i.imgur.com/npl7QgP.png">
-All logged data will be viewable in the second ‘tab’ (figure 2), which presents a log for each individual variable that the user wants to log. The user can choose which variables they want to log, and they can see a variable-optimized historical graph, which the user may set to ‘week’, ‘month’ and ‘year’. There will be a bit of empty space between the ‘happiness’ and ‘pomodoros’ variables and the other variables to signify the difference in source used.
+All logged data will be viewable in the second ‘tab’ (image), which presents a log for each individual variable that the user wants to log. The user can choose which variables they want to log, and they can see a variable-optimized historical graph, which the user may set to ‘week’, ‘month’ and ‘year’. There will be a bit of empty space between the ‘happiness’ and ‘pomodoros’ variables and the other variables to signify the difference in source used.
 
 ### Analysis 
 <img align="right" src="http://i.imgur.com/MZgA7Ph.png">
-The third ‘tab’ (figure 3) is the meat of the game: after some days (that is, after the period of time necessary for a scientifically-responsible longitudinal analysis), it will show the influence that each variable has on the other variables. The app will use a network analysis to calculate these numbers. Links with a weak strength will not be displayed. The user can scroll horizontally to see the strongest influences high-to-low. 
+The third ‘tab’ (image) is the meat of the game: after some days (that is, after the period of time necessary for a scientifically-responsible longitudinal analysis), it will show the influence that each variable has on the other variables. The app will use a network analysis to calculate these numbers. Links with a weak strength will not be displayed. The user can scroll horizontally to see the strongest influences high-to-low. 
 
 # Behind the screens
 
