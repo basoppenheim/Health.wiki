@@ -9,7 +9,7 @@ This app will, in short, apply a longitudinal research on the individual user to
 
 Though its vision has its roots in psychology, it’s important to recognize that its target audience does not consist of the target audience of psycho<i>pathy</i> - psychologically troubled people should rather visit a psychiatrist or psychotherapist. Rather, its target audience consists of the people that want to _improve_ or _optimize_ how well they are doing. Therefore, using this app will not so much solve a problem for the user, because feeling pretty alright is not a problem. This app is instead focused on _further_ increasing the user’s quality of life, by showing which variables the user might need to keep an eye on.
 
-# App
+# Design
 This app, tentatively named Health15 (other candidates: Healthy, TopForm), will be targeted for iPhone and iPod since iPad has no Health.app for now.
 ### Input 
 <img align="right" src="https://raw.githubusercontent.com/BasO/Health15/master/Images/new.png?token=AI_y448ld9S2FVDoqu8orEUVFdMLDL2yks5UtVeVwA%3D%3D">
