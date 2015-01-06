@@ -1,2 +1,7 @@
 * [Introduction](#introduction)
-** [Vision](#vision)
+ * [Vision](#vision)
+* [App](#app)
+ * [Input](#input)
+ * [Log](#log)
+ * [Analysis](#analysis)
+* [Behind the screens](#behindthescreens)
