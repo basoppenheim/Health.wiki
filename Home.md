@@ -10,7 +10,7 @@ This app will, in short, apply a longitudinal research on the individual user to
 Though its vision has its roots in psychology, it’s important to recognize that its target audience does not consist of the target audience of psycho_pathy_ - psychologically troubled people should rather visit a psychiatrist or psychotherapist. Neither does its target audience consist of the people who are content with their current state of life - those would rather feel much better with several booze nights a week. Rather, its target audience consists of the people that want to _improve_ or _optimize_ how well they are doing, using a bit of life-hacking. Therefore, using this app will not so much solve a problem for the user, because feeling alright is not a problem. Instead, using this app will _further_ increase the user’s quality of life, by showing which variables the user might need to watch out for.
 
 # App
-
+This app, tentatively named Health15, will be targeted for iPhone and iPod since iPad has no Health.app as of iOS 8.
 ### Input 
 <img align="right" src="http://i.imgur.com/aRHTnxl.png">
 The app will pull its variables from two sources: it will use Health.app for any biological data that the user records using other apps, and it will use data that the user can input from within the app: on the first ‘tab’ (image), the user can input how they feel using a 5-point scale scoring system that might be (not sure) represented as 5 emotions instead of the numbers 1 to 5. The user can also record their productivity using a build-in [pomodoro system](http://pomodorotechnique.com) function, which will be accessible by scrolling horizontally. Both the ‘happiness’ and ‘pomodoro’-data will, just like the Health.app data, be saved in time, but will unlike Health.app data be limited for use in the app itself. Possibly, there will be a setting to set up an periodical reminder for the “Rate your mood” page in settings. 
@@ -27,13 +27,13 @@ The third ‘tab’ (image) is the meat of the game: after some days (that is, a
 
 The app can be decomposed as follows:
 
-* input (inputViewController)
+* input (inputViewController) - page-based format, containing
  * happiness-rating (happinessViewController)
  * pomodoro system (pomodoroViewController)
-* log (logViewController)
+* log (logViewController) - master-detail format, containing
  * a list of variables that are ‘enabled’, each with a specific color (listViewController)
  * a page for each variable containing the enable-switch and a graph for week/month/year (varViewController)
-* analysis (analysisViewController)
+* analysis (analysisViewController) - page-based format, containing
  * graphic showing the network of influences (networkViewController)
  * list of influences sorted from strong to weak (sortedViewController)
 
