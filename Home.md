@@ -50,3 +50,25 @@ Health data comes from the data in Health.app. To access this data, I will need 
 
 ### Similar applications
 As of now, there are no similar applications. This is a new idea and I plan to distribute it on the App Store for free as a collaboration with the UvA’s psychology department.
+
+### Sequence of steps
+
+#### Minimally viable product
+
+1. Building the navigation minus the second page of 'input' and 'analysis' tabs
+2. Building the "How do you feel"-page (1a)
+3. Building the variable-list page (2a), using only Health.app details
+4. Building the variable-details page (2b), with only graphs for 'week'
+5. Building the pomodoro-page (1b)
+6. Building the scrolling link between 1a and 1b
+6. Adding scrolling graphs for 'month' and 'year' in the variable-details page (2b)
+7. Adding the "how do you feel"-stats to the variable-list page
+8. Adding the pomodoro-stats to the variable-list page
+9. Building a basic analysis page (3a) that quasi-works
+10. Building the sorted-variables page (3b)
+
+#### Extra
+
+11. Using a real network analysis 
+12. Making the number of Health variables dynamic
+13. ...
