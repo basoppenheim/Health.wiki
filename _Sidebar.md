@@ -8,3 +8,4 @@
  * [Possible hardships](#possible-hardships)
  * [Possible extra ideas](#possible-extra-ideas-in-case-of-time-left)
  * [Similar applications](#similar-applications)
+ * [Sequence of steps](#sequence-of-steps)
