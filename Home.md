@@ -55,7 +55,7 @@ As of now, there are no similar applications. This is a new idea and I plan to d
 
 #### Minimally viable product
 
-1. ✔️ Building the navigation minus the master-detail navigation in the log-tab
+1. Building the navigation minus the master-detail navigation in the log-tab
 2. Building the "How do you feel"-page (screen 1a)
 3. Building the variable-list page (2a), using only Health.app details
 4. Building the variable-details page (2b), with only graphs for 'week'
