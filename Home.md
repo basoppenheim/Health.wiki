@@ -55,12 +55,11 @@ As of now, there are no similar applications. This is a new idea and I plan to d
 
 #### Minimally viable product
 
-1. Building the navigation minus the second page of 'input' and 'analysis' tabs
-2. Building the "How do you feel"-page (1a)
+1. ✔️ Building the navigation minus the master-detail navigation in the log-tab
+2. Building the "How do you feel"-page (screen 1a)
 3. Building the variable-list page (2a), using only Health.app details
 4. Building the variable-details page (2b), with only graphs for 'week'
 5. Building the pomodoro-page (1b)
-6. Building the scrolling link between 1a and 1b
 6. Adding scrolling graphs for 'month' and 'year' in the variable-details page (2b)
 7. Adding the "how do you feel"-stats to the variable-list page
 8. Adding the pomodoro-stats to the variable-list page
