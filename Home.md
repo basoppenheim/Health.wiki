@@ -36,6 +36,8 @@ The app can be decomposed as follows:
 * analysis (analysisViewController) - page-based format, containing
  * page 1: graphic showing the network of influences (networkViewController)
  * page 2: list of influences sorted from strong to weak (sortedViewController)
+* other methods:
+ * InAppVar: holds / returns data for health/psy-variables
 
 Health data comes from the data in Health.app. To access this data, I will need to use Health Kit. However, as for now, I’m missing App ID entitlements to be able to do research into this aspect. These entitlements are necessary to run apps that use Health Kit.
 
