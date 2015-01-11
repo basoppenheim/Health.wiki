@@ -39,7 +39,7 @@ The app can be decomposed as follows:
 * other methods:
  * InAppVar: holds / returns data for health/psy-variables
 
-Health data comes from the data in Health.app. To access this data, I will need to use Health Kit. However, as for now, I’m missing App ID entitlements to be able to do research into this aspect. These entitlements are necessary to run apps that use Health Kit.
+I will be using Health Kit for this project.
 
 ### Possible hardships
 * applying the right kind of (psychological) analysis. I will try to get help from psychology professors that specialize in methodology. My goal is to have a relatively new kind of complexity analysis. 
