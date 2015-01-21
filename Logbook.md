@@ -19,22 +19,24 @@ _Reserved for finishing a paper in a different course_
 * individual Happiness scores are saved to a Property List
 * graph for Happiness variable in VariableViewController (previously VarViewController), showing all input data
 
-## Friday 18th
+### Friday 18th
 
 * VariableViewController is theoretically independent of variable
 * Steps (Health Kit) added to the Log list
 * LogViewController dynamically shows variables with data
 * Experiments with a timer for timing Pomodoro's
 
-## Saturday 19th
+### Saturday 19th
 
 * code refactoring
 
-## Sunday 20th
+### Sunday 20th
 
 * - 
 
-## Monday 21st
+# Week 3
+
+### Monday 21st
 
 * DailyScores.plist: second property list to record one score per variable per day
  * may either be an average (e.g. for Happiness) or a total (e.g. for Steps)
@@ -43,7 +45,7 @@ _Reserved for finishing a paper in a different course_
 * new Import ViewController to import Health Kit data:
  * display average Sleep (Health Kit) start time for the past week
 
-## Tuesday 22nd
+### Tuesday 22nd
 
 * HappinessScores.plist is now InputScores.plist
 * PListFunctions: separate class for all functions that read/write to either .plist
