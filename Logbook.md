@@ -67,3 +67,13 @@ _Reserved for finishing a paper in a different course_
  * is now sectioned for in-app data vs other apps' data
 * WaterViewController: ViewController to input how much water/fluid you drank (works in Log)
 * import Steps in ImportViewController (works in Log but 2014-12-29 to -31 are not saved right)
+
+### Wednesday 23th
+
+* Rethought PListFunctions class. Based on this:
+ * Each .plist file (InputScores & DailyScores) are now handled by separate classes, which are practically full rewrites of the original PListFunctions, and contain basic similarities to each other:
+   * InputScores-class and DailyScore-class each contain (inter alia):
+     * one write-function
+      * several read-functions
+      * a syncInputDict function to be used in all willViewAppear functions, to ensure the latest Dict is in use
+ * rethinking and refactoring of code where PListFunctions was in use
