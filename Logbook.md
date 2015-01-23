@@ -77,3 +77,12 @@ _Reserved for finishing a paper in a different course_
       * several read-functions
       * a syncInputDict function to be used in all willViewAppear functions, to ensure the latest Dict is in use
  * rethinking and refactoring of code where PListFunctions was in use
+
+### Thursday 24th
+
+* New Statistics class. Contains (for now) a working method to calculate Pearson's correlation
+* Considered colors for Log table
+
+### Friday 25th
+
+* CorrelationsViewController: a practically ready-to-ship Analysis view
